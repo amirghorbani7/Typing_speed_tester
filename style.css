@@ -125,6 +125,7 @@ body {
     padding: 2em 2em;
     color: #ffffff;
     background: #429890;
+    text-align: justify;
 }
 
 
@@ -178,7 +179,6 @@ body {
     font-weight: bold;
 }
 .pattern{
-    direction: rtl;
     padding-top: 10px;
 
 }
